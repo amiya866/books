@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-11-28T08:29:06+08:00",
+  "generated_at": "2026-11-29T11:43:59+08:00",
   "source": "https://abysstrades.xyz",
   "items": [
     {
       "symbol": "AU",
       "name": "沪金",
       "sector": "贵金属",
-      "updated_at": "2026-11-27T09:19:30+08:00",
+      "updated_at": "2026-11-28T17:06:55+00:00",
       "quote": {
-        "last": 766.5,
-        "change_pct": 0.0134599,
-        "time": "2026-11-27 09:19:18",
-        "open_interest": 160079.0,
-        "volume": 125462.0
+        "last": 781.36,
+        "change_pct": 0.0079723,
+        "time": "2026-11-30 02:30:00",
+        "open_interest": 168823.0,
+        "volume": 213936.0
       },
-      "score": -1.76,
+      "score": -1.32,
       "bias": "偏空",
       "tone": "down",
       "support": [
-        761.8,
-        737.96
+        780.76,
+        775.6
       ],
       "resistance": [
-        767.68,
-        770.54
+        789.0,
+        807.28
       ],
       "long": {
         "priority": "次选",
         "status": "未触发",
-        "trigger": 768.14,
-        "trigger_text": "60分钟收盘站上 768.14，随后回踩不破",
+        "trigger": 789.46,
+        "trigger_text": "60分钟收盘站上 789.46，随后回踩不破",
         "entry": [
-          767.1,
-          768.26
+          788.42,
+          789.58
         ],
-        "stop": 761.34,
+        "stop": 780.3,
         "targets": [
-          777.26,
-          783.5
+          807.28,
+          810.0
         ],
-        "invalid": "60分钟重新跌破 761.34",
+        "invalid": "60分钟重新跌破 780.30",
         "confirmation": "突破不是买点本身；回踩确认后才执行"
       },
       "short": {
         "priority": "优先观察",
         "status": "未触发",
-        "trigger": 761.34,
-        "trigger_text": "60分钟收盘跌破 761.34，随后反抽不过",
+        "trigger": 780.3,
+        "trigger_text": "60分钟收盘跌破 780.30，随后反抽不过",
         "entry": [
-          761.22,
-          762.4
+          780.18,
+          781.34
         ],
-        "stop": 768.14,
+        "stop": 789.46,
         "targets": [
-          737.96,
-          745.98
+          768.1,
+          759.76
         ],
-        "invalid": "60分钟重新站上 768.14",
+        "invalid": "60分钟重新站上 789.46",
         "confirmation": "破位不是卖点本身；反抽确认后才执行"
       },
       "ari": {
@@ -64,18 +64,17 @@
         "momentum": "空头动量扩张"
       },
       "daily": {
-        "score": -2.04,
+        "score": -2.27,
         "bias": "偏空"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=AU",
-      "stale": true,
-      "fetch_error": "Command '['curl', '-L', '--max-time', '25', '--retry', '2', '-sS', 'https://abysstrades.xyz/data/symbols/AU.json']' timed out after 90 seconds"
+      "stale": false
     },
     {
       "symbol": "AG",
       "name": "沪银",
       "sector": "贵金属",
-      "updated_at": "2026-11-27T22:11:15+00:00",
+      "updated_at": "2026-11-28T17:06:54+00:00",
       "quote": {
         "last": 10344.0,
         "change_pct": 0.0374085,
@@ -143,7 +142,7 @@
       "symbol": "CU",
       "name": "沪铜",
       "sector": "有色",
-      "updated_at": "2026-11-27T22:11:17+00:00",
+      "updated_at": "2026-11-28T17:06:58+00:00",
       "quote": {
         "last": 92590.0,
         "change_pct": 0.008386,
@@ -211,7 +210,7 @@
       "symbol": "AL",
       "name": "沪铝",
       "sector": "有色",
-      "updated_at": "2026-11-27T22:11:15+00:00",
+      "updated_at": "2026-11-28T17:06:54+00:00",
       "quote": {
         "last": 21205.0,
         "change_pct": -0.0046937,
@@ -279,7 +278,7 @@
       "symbol": "ZN",
       "name": "沪锌",
       "sector": "有色",
-      "updated_at": "2026-11-27T22:11:30+00:00",
+      "updated_at": "2026-11-28T17:07:17+00:00",
       "quote": {
         "last": 23915.0,
         "change_pct": 0.0006276,
@@ -347,57 +346,57 @@
       "symbol": "PB",
       "name": "沪铅",
       "sector": "有色",
-      "updated_at": "2026-11-27T09:20:01+08:00",
+      "updated_at": "2026-11-28T17:07:06+00:00",
       "quote": {
-        "last": 15435.0,
-        "change_pct": 0.016129,
-        "time": "2026-11-27 09:19:18",
-        "open_interest": 70020.0,
-        "volume": 36321.0
+        "last": 15365.0,
+        "change_pct": -0.0045351,
+        "time": "2026-11-30 01:00:00",
+        "open_interest": 64753.0,
+        "volume": 22025.0
       },
-      "score": -1.01,
-      "bias": "震荡/等待",
-      "tone": "neutral",
+      "score": -1.57,
+      "bias": "偏空",
+      "tone": "down",
       "support": [
-        15425.0,
-        15330.0
+        15320.0,
+        15215.0
       ],
       "resistance": [
-        15480.0,
-        15610.0
+        15380.0,
+        15405.0
       ],
       "long": {
         "priority": "次选",
         "status": "未触发",
-        "trigger": 15490.0,
-        "trigger_text": "60分钟收盘站上 15,490，随后回踩不破",
+        "trigger": 15390.0,
+        "trigger_text": "60分钟收盘站上 15,390，随后回踩不破",
         "entry": [
-          15470.0,
-          15490.0
+          15365.0,
+          15390.0
         ],
-        "stop": 15410.0,
+        "stop": 15305.0,
         "targets": [
-          15610.0,
-          15670.0
+          15505.0,
+          15580.0
         ],
-        "invalid": "60分钟重新跌破 15,410",
+        "invalid": "60分钟重新跌破 15,305",
         "confirmation": "突破不是买点本身；回踩确认后才执行"
       },
       "short": {
         "priority": "优先观察",
         "status": "未触发",
-        "trigger": 15410.0,
-        "trigger_text": "60分钟收盘跌破 15,410，随后反抽不过",
+        "trigger": 15305.0,
+        "trigger_text": "60分钟收盘跌破 15,305，随后反抽不过",
         "entry": [
-          15410.0,
-          15435.0
-        ],
-        "stop": 15490.0,
-        "targets": [
           15305.0,
-          15230.0
+          15330.0
         ],
-        "invalid": "60分钟重新站上 15,490",
+        "stop": 15390.0,
+        "targets": [
+          15190.0,
+          15115.0
+        ],
+        "invalid": "60分钟重新站上 15,390",
         "confirmation": "破位不是卖点本身；反抽确认后才执行"
       },
       "ari": {
@@ -405,18 +404,17 @@
         "momentum": "空头动量扩张"
       },
       "daily": {
-        "score": -2.19,
+        "score": -2.22,
         "bias": "偏空"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=PB",
-      "stale": true,
-      "fetch_error": "Expecting ',' delimiter: line 1 column 107321 (char 107320)"
+      "stale": false
     },
     {
       "symbol": "NI",
       "name": "沪镍",
       "sector": "有色",
-      "updated_at": "2026-11-27T22:11:22+00:00",
+      "updated_at": "2026-11-28T17:07:08+00:00",
       "quote": {
         "last": 119040.0,
         "change_pct": -0.0006716,
@@ -484,7 +482,7 @@
       "symbol": "SN",
       "name": "沪锡",
       "sector": "有色",
-      "updated_at": "2026-11-27T22:11:27+00:00",
+      "updated_at": "2026-11-28T17:07:14+00:00",
       "quote": {
         "last": 311020.0,
         "change_pct": 0.0509918,
@@ -549,10 +547,7 @@
       "stale": false
     }
   ],
-  "errors": [
-    "AU: 沿用上一版（Command '['curl', '-L', '--max-time', '25', '--retry', '2', '-sS', 'https://abysstrades.xyz/data/symbols/AU.json']' timed out after 90 seconds）",
-    "PB: 沿用上一版（Expecting ',' delimiter: line 1 column 107321 (char 107320)）"
-  ],
+  "errors": [],
   "xs": {
     "active": true,
     "status": "不可记账、不可交易",
