@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><title>有色截面配置 · 实盘监控</title>
+<script src="echarts.min.js"></script>
+<style>
+body{font-family:'Microsoft YaHei',sans-serif;max-width:1300px;margin:0 auto;padding:20px;background:#f5f5f5}
+.cards{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}
+.card{background:#fff;border-radius:10px;padding:14px 20px;box-shadow:0 1px 4px #ccc;min-width:150px}
+.card b{display:block;font-size:22px;margin-top:4px}
+.up{color:#c0392b}.dn{color:#1e8449}
+table{border-collapse:collapse;width:100%;background:#fff;margin:10px 0}
+th,td{border:1px solid #ddd;padding:6px 9px;text-align:center;font-size:13px}
+th{background:#f0ead6}
+#ec{width:100%;height:480px;background:#fff;border:1px solid #ddd;border-radius:8px;margin:10px 0}
+.note{background:#fff8e1;border:1px solid #b8860b;border-radius:8px;padding:10px 16px;line-height:1.7;font-size:13px}
+.tag{padding:2px 10px;border-radius:4px;color:#fff;font-size:13px}
+.tL{background:#d43f3a}.tS{background:#3a9b5c}
+.sym{cursor:pointer;padding:3px 10px;border-radius:5px;margin:2px;display:inline-block;background:#eee}
+.sym.on{background:#b8860b;color:#fff}
+</style></head><body>
+<h2>有色截面多空配置 · 实盘监控 <span style="font-size:14px;color:#888">（交易日 14:55 盘中预估 · 15:37 收盘记账 · 22:55 晚间刷新 ｜ <a href="metals.html" style="color:#b8860b">金属量化总览（金银+有色） →</a> ｜ <a href="full.html" style="color:#b8860b">完整回测面板 →</a>）</span></h2>
+<div class="note" id="note"></div>
+<div class="cards" id="cards"></div>
+<div id="ec"></div>
+<div style="margin:8px 0" id="posbox"></div>
+<div class="note" id="whybox"></div>
+<div style="margin:8px 0" id="symbox"></div>
+<div id="bd"></div>
+<h3>调仓记录（近30条）</h3><div id="ev"></div>
+<script>
+const D = {"sig_date": "2026-12-08", "capital": 10000000, "equity": 8813267.76, "cum": -0.1187, "today_pnl": 78890.39, "ann": -0.4509, "sharpe": -2.47, "mdd": -0.1677, "curve": [["2026-09-18", 10000000.0], ["2026-09-21", 10005288.26], ["2026-09-22", 10039971.85], ["2026-09-23", 10044185.29], ["2026-09-24", 9976126.18], ["2026-09-28", 9989940.32], ["2026-09-29", 9930866.53], ["2026-09-30", 9958944.41], ["2026-10-08", 10071746.8], ["2026-10-09", 10086555.42], ["2026-10-12", 10020840.31], ["2026-10-13", 10166884.02], ["2026-10-14", 9935042.85], ["2026-10-15", 9904711.7], ["2026-10-16", 9860978.13], ["2026-10-19", 9997446.14], ["2026-10-20", 10028761.37], ["2026-10-21", 10218180.2], ["2026-10-22", 10341515.07], ["2026-10-23", 10319130.15], ["2026-10-26", 10196014.01], ["2026-10-27", 10115209.64], ["2026-10-28", 10134601.16], ["2026-10-29", 10193922.48], ["2026-10-30", 10102219.83], ["2026-11-02", 10079723.06], ["2026-11-03", 10279668.56], ["2026-11-04", 10324473.85], ["2026-11-05", 10451156.56], ["2026-11-06", 10494659.55], ["2026-11-09", 10392750.11], ["2026-11-10", 10333133.29], ["2026-11-11", 10268700.76], ["2026-11-12", 10193582.17], ["2026-11-13", 10110685.26], ["2026-11-16", 10148242.8], ["2026-11-17", 10257366.81], ["2026-11-18", 9749861.97], ["2026-11-19", 9445624.16], ["2026-11-20", 9389595.36], ["2026-11-23", 9313418.35], ["2026-11-24", 9317038.44], ["2026-11-25", 9696778.83], ["2026-11-26", 9729230.22], ["2026-11-27", 9309018.75], ["2026-11-30", 9324845.06], ["2026-12-01", 9274399.48], ["2026-12-02", 9140813.31], ["2026-12-03", 8978003.47], ["2026-12-04", 8951625.9], ["2026-12-07", 8734377.37], ["2026-12-08", 8813267.76]], "scores": [["镍", 1.269], ["铝", 1.23], ["锌", 0.916], ["铅", 0.581], ["铜", 0.334], ["锡", 0.158]], "longs": ["铝", "镍"], "shorts": ["铜", "锡"], "events": [["2026-12-08", "开空", "锡", 0.158], ["2026-12-08", "开多", "镍", 1.269], ["2026-12-08", "平空", "铅", 0.581], ["2026-12-08", "平多", "锡", 0.158], ["2026-12-07", "开多", "锡", 1.297], ["2026-12-07", "平多", "镍", 1.113], ["2026-12-04", "开多", "铝", 1.443], ["2026-12-04", "平多", "锌", 1.067], ["2026-12-03", "开空", "铅", 0.281], ["2026-12-03", "平空", "锡", 0.718], ["2026-12-02", "开多", "镍", 0.974], ["2026-12-02", "平多", "铅", 0.474], ["2026-11-23", "开多", "铅", 0.814], ["2026-11-23", "平多", "铝", 0.443], ["2026-11-20", "开空", "锡", 0.083], ["2026-11-20", "开空", "铜", -0.845], ["2026-11-20", "开多", "铝", 0.582], ["2026-11-20", "平空", "铅", 0.361], ["2026-11-20", "平空", "镍", 0.186], ["2026-11-20", "平多", "铜", -0.845], ["2026-11-19", "开多", "锌", 1.148], ["2026-11-19", "平多", "锡", 0.396], ["2026-11-17", "开多", "铜", 0.819], ["2026-11-17", "平多", "锌", 0.75], ["2026-11-16", "开多", "锡", 1.271], ["2026-11-16", "平多", "铝", 0.53], ["2026-11-13", "开空", "铅", -0.099], ["2026-11-13", "平空", "铜", 0.459], ["2026-11-11", "开空", "铜", -0.132], ["2026-11-11", "开空", "镍", -0.664]], "breakdown": {"CU": [{"factor": "注销占比", "weight": 0.24, "z": -1.0, "contrib": -0.24}, {"factor": "进口盈亏", "weight": 0.22, "z": 3.03, "contrib": 0.667}, {"factor": "升贴水", "weight": 0.159, "z": 0.27, "contrib": 0.043}, {"factor": "TC变化率", "weight": 0.14, "z": 1.77, "contrib": 0.247}, {"factor": "美元指数变化率", "weight": 0.127, "z": -2.78, "contrib": -0.352}, {"factor": "外盘强弱", "weight": 0.097, "z": -0.32, "contrib": -0.031}, {"factor": "股商背离", "weight": -0.018, "z": -0.02, "contrib": 0.0}], "AL": [{"factor": "股商背离", "weight": 0.527, "z": -0.09, "contrib": -0.049}, {"factor": "动量", "weight": -0.473, "z": -2.7, "contrib": 1.279}], "ZN": [{"factor": "外盘强弱", "weight": 0.482, "z": -0.71, "contrib": -0.341}, {"factor": "动量", "weight": -0.437, "z": -3.02, "contrib": 1.321}, {"factor": "股商背离", "weight": 0.081, "z": -0.78, "contrib": -0.063}], "PB": [{"factor": "动量", "weight": -0.455, "z": -1.19, "contrib": 0.543}, {"factor": "股商背离", "weight": -0.285, "z": -1.04, "contrib": 0.298}, {"factor": "外盘强弱", "weight": -0.26, "z": 1.0, "contrib": -0.26}], "NI": [{"factor": "注销占比", "weight": 0.388, "z": 5.36, "contrib": 2.081}, {"factor": "升贴水", "weight": 0.352, "z": -0.75, "contrib": -0.266}, {"factor": "外盘强弱", "weight": 0.26, "z": -0.07, "contrib": -0.018}], "SN": [{"factor": "SOX", "weight": 0.535, "z": -0.96, "contrib": -0.514}, {"factor": "升贴水", "weight": 0.465, "z": 1.44, "contrib": 0.672}]}, "stale": ["镍·纯镍社库(至11-27,滞后7日)", "锡·社库(至11-27,滞后7日)"], "why": ["<b>多·铝</b>(评分+1.23)：动量(z=-2.7→贡献+1.28)；拖累 股商背离(-0.05)", "<b>多·镍</b>(评分+1.27)：注销占比(z=+5.4→贡献+2.08)；拖累 升贴水(-0.27)", "<b>空·铜</b>(评分+0.33)：进口盈亏(z=+3.0→贡献+0.67)、TC变化率(z=+1.8→贡献+0.25)；拖累 美元指数变化率(-0.35)", "<b>空·锡</b>(评分+0.16)：升贴水(z=+1.4→贡献+0.67)；拖累 SOX(-0.51)", "今日调仓：平多锡；平空铅；开多镍；开空锡"], "preview": null, "model_version": "v3.2_corrnorm_top2", "rule_start": "2026-11-09", "model_history": [{"date": "2026-09-18", "version": "v3.0_buf1", "note": "日频IC加权+滞回1名"}, {"date": "2026-10-27", "version": "v3.1_strict_top2", "note": "权重不变，buf=1→0；净值连续不重置"}, {"date": "2026-11-10", "version": "v3.2_corrnorm_top2", "note": "品种内偏IC去相关权重，buf=0不变；净值连续不重置"}], "trade_allowed": true, "accounting_allowed": true, "integrity": {"active": false, "status": "账实检查通过", "checked_at": "2026-12-08T15:32:56"}};
+const NAMES = ['铜','铝','锌','铅','镍','锡'];
+const fmtM = v => (v/10000).toFixed(1) + '万';
+document.getElementById('note').innerHTML =
+  (D.preview ? `<div style="background:#fdecea;border:2px solid #c0392b;border-radius:8px;padding:8px 12px;font-weight:bold;color:#c0392b;margin-bottom:6px">⚡ 盘中预估（${D.preview.time} 价格测算，未收盘，不记账）｜预估今日盈亏 ${(D.preview.est_pnl/10000).toFixed(1)}万 ｜若现在收盘: ${D.preview.sig} ｜预估持仓: 多${D.preview.longs.join('/')} 空${D.preview.shorts.join('/')}　<span style="font-weight:normal">（官方记账以收盘后 15:37/22:55 档为准）</span></div>` : '') +
+  (D.stale && D.stale.length ? `<div style="color:#c0392b;font-weight:bold">⚠ 因子断更告警（评分含陈旧数据，谨慎参考）: ${D.stale.join('；')}</div>` : '') +
+  `信号日 ${D.sig_date} ｜ 模型 ${D.model_version || 'v3.0_buf1'}（${D.rule_start || '2026-09-18'}起）｜ 规则: 日频偏IC去相关评分→top2多/bottom2空, ${['v3.1_strict_top2','v3.2_corrnorm_top2'].includes(D.model_version) ? '严格排名buf=0' : '滞回1名'}, 成本0.02%/边, 权重冻结于训练窗(2021-03~2024-06)｜ 净值连续不重置`;
+const cls = v => v >= 0 ? 'up' : 'dn';
+document.getElementById('cards').innerHTML =
+  `<div class="card">当前资金<b>${fmtM(D.equity)}</b></div>` +
+  `<div class="card">累计收益<b class="${cls(D.cum)}">${(D.cum*100).toFixed(2)}%</b></div>` +
+  `<div class="card">今日盈亏<b class="${cls(D.today_pnl)}">${fmtM(D.today_pnl)}</b></div>` +
+  `<div class="card">年化<b>${D.ann == null ? '—' : (D.ann*100).toFixed(1)+'%'}</b></div>` +
+  `<div class="card">Sharpe<b>${D.sharpe == null ? '—' : D.sharpe.toFixed(2)}</b></div>` +
+  `<div class="card">最大回撤<b class="dn">${(D.mdd*100).toFixed(1)}%</b></div>`;
+document.getElementById('posbox').innerHTML =
+  '当前持仓: ' + D.longs.map(s => `<span class="tag tL">多 ${s}</span>`).join(' ') + ' ' +
+  D.shorts.map(s => `<span class="tag tS">空 ${s}</span>`).join(' ') +
+  '　｜　最新评分: ' + D.scores.map(([n, v]) => `${n} ${v}`).join(' / ');
+document.getElementById('whybox').innerHTML =
+  '<b>今日为何这么配置（' + D.sig_date + '）</b><br>' + D.why.join('<br>') +
+  '<br><span style="color:#888">每行=该持仓腿评分的主要因子来源（z=因子历史分位，贡献=z×权重，加总=该品种总分）；逐因子完整拆解见下方各品种表与 <a href="full.html">完整回测面板</a>。</span>';
+const ch = echarts.init(document.getElementById('ec'));
+ch.setOption({animation: false,
+  grid: [{top: 40, height: '60%'}, {top: '74%', height: '16%'}],
+  xAxis: [{type: 'category', data: D.curve.map(x => x[0])}, {type: 'category', data: D.curve.map(x => x[0]), gridIndex: 1, show: false}],
+  yAxis: [{scale: true, name: '资金(元)'}, {scale: true, gridIndex: 1, name: '日盈亏%'}],
+  dataZoom: [{type: 'inside', xAxisIndex: [0,1]}, {type: 'slider', xAxisIndex: [0,1], top: '93%'}],
+  tooltip: {trigger: 'axis'},
+  series: [
+    {name: '资金', type: 'line', data: D.curve.map(x => x[1]), showSymbol: false, areaStyle: {opacity: 0.1}},
+    {name: '日盈亏%', type: 'bar', xAxisIndex: 1, yAxisIndex: 1,
+     data: D.curve.map((x, i) => i === 0 ? 0 : +((x[1]/D.curve[i-1][1]-1)*100).toFixed(3)),
+     itemStyle: {color: p => p.value >= 0 ? '#d43f3a' : '#3a9b5c'}},
+  ]});
+let sym = 'CU';
+const sb = document.getElementById('symbox');
+NAMES.forEach((n, i) => { const s = document.createElement('span'); s.className = 'sym' + (i === 0 ? ' on' : '');
+  s.textContent = n; s.id = 'sym' + ['CU','AL','ZN','PB','NI','SN'][i];
+  s.onclick = () => { sym = ['CU','AL','ZN','PB','NI','SN'][i]; renderBd(); }; sb.appendChild(s); });
+function renderBd() {
+  ['CU','AL','ZN','PB','NI','SN'].forEach(S => document.getElementById('sym' + S).className = 'sym' + (S === sym ? ' on' : ''));
+  const rows = D.breakdown[sym] || [];
+  let t = '<table><tr><th>因子</th><th>权重</th><th>最新z</th><th>贡献</th></tr>';
+  rows.forEach(r => t += `<tr><td>${r.factor}</td><td>${(r.weight*100).toFixed(0)}%</td><td>${r.z}</td><td>${r.contrib}</td></tr>`);
+  document.getElementById('bd').innerHTML = t + '</table>';
+}
+renderBd();
+document.getElementById('ev').innerHTML = '<table><tr><th>日期</th><th>动作</th><th>品种</th><th>评分</th></tr>' +
+  D.events.map(e => `<tr><td>${e[0]}</td><td class="${e[1].includes('多') ? 'up' : 'dn'}">${e[1]}</td><td>${e[2]}</td><td>${e[3]}</td></tr>`).join('') + '</table>';
+</script></body></html>
