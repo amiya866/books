@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:58:25+08:00",
+  "generated_at": "2026-12-08T15:09:59+08:00",
   "source": "https://abysstrades.xyz",
   "items": [
     {
@@ -414,24 +414,24 @@
       "symbol": "NI",
       "name": "沪镍",
       "sector": "有色",
-      "updated_at": "2026-12-07T15:34:20+08:00",
+      "updated_at": "2026-12-08T03:05:30+00:00",
       "quote": {
-        "last": 116860.0,
-        "change_pct": -0.0165783,
-        "time": "2026-12-07 15:00:00",
-        "open_interest": 119200.0,
-        "volume": 136412.0
+        "last": 116230.0,
+        "change_pct": -0.0119857,
+        "time": "2026-12-08 11:05:00",
+        "open_interest": 122045.0,
+        "volume": 93456.0
       },
-      "score": -2.36,
+      "score": -2.37,
       "bias": "偏空",
       "tone": "down",
       "support": [
-        116680.0,
-        114610.0
+        115950.0,
+        115550.0
       ],
       "resistance": [
         117080.0,
-        117390.0
+        117450.0
       ],
       "long": {
         "priority": "次选",
@@ -442,27 +442,27 @@
           117010.0,
           117150.0
         ],
-        "stop": 116620.0,
+        "stop": 115880.0,
         "targets": [
-          117840.0,
-          118320.0
+          118810.0,
+          119950.0
         ],
-        "invalid": "60分钟重新跌破 116,620",
+        "invalid": "60分钟重新跌破 115,880",
         "confirmation": "突破不是买点本身；回踩确认后才执行"
       },
       "short": {
         "priority": "优先观察",
         "status": "未触发",
-        "trigger": 116620.0,
-        "trigger_text": "60分钟收盘跌破 116,620，随后反抽不过",
+        "trigger": 115880.0,
+        "trigger_text": "60分钟收盘跌破 115,880，随后反抽不过",
         "entry": [
-          116610.0,
-          116750.0
+          115870.0,
+          116020.0
         ],
         "stop": 117140.0,
         "targets": [
-          114610.0,
-          115440.0
+          114210.0,
+          113070.0
         ],
         "invalid": "60分钟重新站上 117,140",
         "confirmation": "破位不是卖点本身；反抽确认后才执行"
@@ -472,12 +472,11 @@
         "momentum": "空头动量扩张"
       },
       "daily": {
-        "score": -2.11,
+        "score": -2.35,
         "bias": "偏空"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=NI",
-      "stale": true,
-      "fetch_error": "Expecting ':' delimiter: line 1 column 22802 (char 22801)"
+      "stale": false
     },
     {
       "symbol": "SN",
@@ -548,16 +547,12 @@
       "stale": false
     }
   ],
-  "errors": [
-    "NI: 沿用上一版（Expecting ':' delimiter: line 1 column 22802 (char 22801)）"
-  ],
+  "errors": [],
   "xs": {
-    "active": true,
-    "status": "不可记账、不可交易",
-    "reasons": [
-      "影子组合运行异常：TimeoutExpired"
-    ],
+    "active": false,
+    "status": "账实检查通过",
+    "reasons": [],
     "sig_date": "2026-12-07",
-    "equity": 8951625.9
+    "equity": 8734377.37
   }
 }
