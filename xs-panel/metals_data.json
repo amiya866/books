@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:56:37+08:00",
+  "generated_at": "2026-12-14T15:42:58+08:00",
   "source": "https://abysstrades.xyz",
   "items": [
     {
@@ -552,7 +552,7 @@
     "active": false,
     "status": "账实检查通过",
     "reasons": [],
-    "sig_date": "2026-12-11",
-    "equity": 8868976.44
+    "sig_date": "2026-12-14",
+    "equity": 8810396.81
   }
 }
