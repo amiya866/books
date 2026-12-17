@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-16T15:43:07+08:00",
+  "generated_at": "2026-12-17T10:44:38+08:00",
   "source": "https://abysstrades.xyz",
   "items": [
     {
       "symbol": "AU",
       "name": "沪金",
       "sector": "贵金属",
-      "updated_at": "2026-12-16T15:34:16+08:00",
+      "updated_at": "2026-12-17T10:19:14+08:00",
       "quote": {
-        "last": 796.96,
-        "change_pct": 0.0014325,
-        "time": "2026-12-16 15:00:00",
-        "open_interest": 167735.0,
-        "volume": 275374.0
+        "last": 796.68,
+        "change_pct": -0.0020043,
+        "time": "2026-12-17 10:15:00",
+        "open_interest": 169571.0,
+        "volume": 235203.0
       },
-      "score": -0.29,
+      "score": -0.26,
       "bias": "震荡/等待",
       "tone": "neutral",
       "support": [
-        789.8,
-        788.98
+        796.32,
+        795.06
       ],
       "resistance": [
-        799.9,
-        805.5
+        805.5,
+        807.28
       ],
       "long": {
         "priority": "次选",
         "status": "未触发",
-        "trigger": 800.26,
-        "trigger_text": "60分钟收盘站上 800.26，随后回踩不破",
+        "trigger": 805.9,
+        "trigger_text": "60分钟收盘站上 805.90，随后回踩不破",
         "entry": [
-          799.42,
-          800.36
+          805.0,
+          806.0
         ],
-        "stop": 789.44,
+        "stop": 795.92,
         "targets": [
-          814.56,
-          824.4
+          819.12,
+          828.18
         ],
-        "invalid": "60分钟重新跌破 789.44",
+        "invalid": "60分钟重新跌破 795.92",
         "confirmation": "突破不是买点本身；回踩确认后才执行"
       },
       "short": {
         "priority": "优先观察",
         "status": "未触发",
-        "trigger": 789.44,
-        "trigger_text": "60分钟收盘跌破 789.44，随后反抽不过",
+        "trigger": 795.92,
+        "trigger_text": "60分钟收盘跌破 795.92，随后反抽不过",
         "entry": [
-          789.34,
-          790.28
+          795.82,
+          796.84
         ],
-        "stop": 800.26,
+        "stop": 805.9,
         "targets": [
-          775.14,
-          765.3
+          782.7,
+          773.64
         ],
-        "invalid": "60分钟重新站上 800.26",
+        "invalid": "60分钟重新站上 805.90",
         "confirmation": "破位不是卖点本身；反抽确认后才执行"
       },
       "ari": {
@@ -74,65 +74,65 @@
       "symbol": "AG",
       "name": "沪银",
       "sector": "贵金属",
-      "updated_at": "2026-12-16T15:34:15+08:00",
+      "updated_at": "2026-12-17T10:19:13+08:00",
       "quote": {
-        "last": 10130.0,
-        "change_pct": 0.0093663,
-        "time": "2026-12-16 15:00:00",
-        "open_interest": 276208.0,
-        "volume": 1085749.0
+        "last": 10219.0,
+        "change_pct": 0.004423,
+        "time": "2026-12-17 10:15:00",
+        "open_interest": 282205.0,
+        "volume": 777710.0
       },
-      "score": -1.17,
+      "score": -0.68,
       "bias": "震荡/等待",
       "tone": "neutral",
       "support": [
-        10107.0,
-        9976.0
+        10180.0,
+        10112.0
       ],
       "resistance": [
-        10305.0,
-        10350.0
+        10335.0,
+        11035.0
       ],
       "long": {
         "priority": "次选",
         "status": "未触发",
-        "trigger": 10317.0,
-        "trigger_text": "60分钟收盘站上 10,317，随后回踩不破",
+        "trigger": 10347.0,
+        "trigger_text": "60分钟收盘站上 10,347，随后回踩不破",
         "entry": [
-          10292.0,
-          10319.0
+          10321.0,
+          10350.0
         ],
-        "stop": 10095.0,
+        "stop": 10168.0,
         "targets": [
-          10611.0,
-          10812.0
+          11035.0,
+          10751.0
         ],
-        "invalid": "60分钟重新跌破 10,095",
+        "invalid": "60分钟重新跌破 10,168",
         "confirmation": "突破不是买点本身；回踩确认后才执行"
       },
       "short": {
         "priority": "优先观察",
         "status": "未触发",
-        "trigger": 10095.0,
-        "trigger_text": "60分钟收盘跌破 10,095，随后反抽不过",
+        "trigger": 10168.0,
+        "trigger_text": "60分钟收盘跌破 10,168，随后反抽不过",
         "entry": [
-          10093.0,
-          10120.0
+          10165.0,
+          10194.0
         ],
-        "stop": 10317.0,
+        "stop": 10347.0,
         "targets": [
-          9801.0,
-          9600.0
+          9928.0,
+          9764.0
         ],
-        "invalid": "60分钟重新站上 10,317",
+        "invalid": "60分钟重新站上 10,347",
         "confirmation": "破位不是卖点本身；反抽确认后才执行"
       },
       "ari": {
-        "environment": "RED · 空头主场",
-        "momentum": "空头动量扩张"
+        "environment": "YELLOW · 过渡区",
+        "momentum": "动量过渡，等待方向"
       },
       "daily": {
-        "score": -0.99,
+        "score": -0.98,
         "bias": "震荡/等待"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=AG",
@@ -142,57 +142,57 @@
       "symbol": "CU",
       "name": "沪铜",
       "sector": "有色",
-      "updated_at": "2026-12-16T15:34:20+08:00",
+      "updated_at": "2026-12-17T10:19:17+08:00",
       "quote": {
-        "last": 91500.0,
-        "change_pct": 0.0201806,
-        "time": "2026-12-16 15:00:00",
-        "open_interest": 181605.0,
-        "volume": 161853.0
+        "last": 92610.0,
+        "change_pct": 0.0210584,
+        "time": "2026-12-17 10:15:00",
+        "open_interest": 174524.0,
+        "volume": 65742.0
       },
-      "score": -0.5,
+      "score": 0.49,
       "bias": "震荡/等待",
       "tone": "neutral",
       "support": [
-        91380.0,
-        91000.0
+        92290.0,
+        91760.0
       ],
       "resistance": [
-        91730.0,
-        92390.0
+        92890.0,
+        93230.0
       ],
       "long": {
-        "priority": "次选",
+        "priority": "优先观察",
         "status": "未触发",
-        "trigger": 91800.0,
-        "trigger_text": "60分钟收盘站上 91,800，随后回踩不破",
+        "trigger": 92960.0,
+        "trigger_text": "60分钟收盘站上 92,960，随后回踩不破",
         "entry": [
-          91640.0,
-          91820.0
+          92810.0,
+          92970.0
         ],
-        "stop": 91160.0,
+        "stop": 92210.0,
         "targets": [
-          92680.0,
-          93280.0
+          93960.0,
+          94650.0
         ],
-        "invalid": "60分钟重新跌破 91,160",
+        "invalid": "60分钟重新跌破 92,210",
         "confirmation": "突破不是买点本身；回踩确认后才执行"
       },
       "short": {
-        "priority": "优先观察",
+        "priority": "次选",
         "status": "未触发",
-        "trigger": 91310.0,
-        "trigger_text": "60分钟收盘跌破 91,310，随后反抽不过",
+        "trigger": 92210.0,
+        "trigger_text": "60分钟收盘跌破 92,210，随后反抽不过",
         "entry": [
-          91290.0,
-          91470.0
+          92200.0,
+          92370.0
         ],
-        "stop": 91950.0,
+        "stop": 92960.0,
         "targets": [
-          90430.0,
-          89830.0
+          91210.0,
+          90520.0
         ],
-        "invalid": "60分钟重新站上 91,950",
+        "invalid": "60分钟重新站上 92,960",
         "confirmation": "破位不是卖点本身；反抽确认后才执行"
       },
       "ari": {
@@ -200,7 +200,7 @@
         "momentum": "动量过渡，等待方向"
       },
       "daily": {
-        "score": -0.4,
+        "score": 0.53,
         "bias": "震荡/等待"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=CU",
@@ -210,261 +210,57 @@
       "symbol": "AL",
       "name": "沪铝",
       "sector": "有色",
-      "updated_at": "2026-12-16T15:34:16+08:00",
+      "updated_at": "2026-12-17T10:19:13+08:00",
       "quote": {
-        "last": 18915.0,
-        "change_pct": 0.0010585,
-        "time": "2026-12-16 15:00:00",
-        "open_interest": 302847.0,
-        "volume": 402625.0
+        "last": 18980.0,
+        "change_pct": 0.0066295,
+        "time": "2026-12-17 10:15:00",
+        "open_interest": 299916.0,
+        "volume": 188390.0
       },
-      "score": -1.5,
+      "score": -1.69,
       "bias": "偏空",
       "tone": "down",
       "support": [
         18890.0,
-        18610.0
+        18635.0
       ],
       "resistance": [
-        19155.0,
-        19365.0
+        18995.0,
+        19115.0
       ],
       "long": {
         "priority": "次选",
         "status": "未触发",
-        "trigger": 19170.0,
-        "trigger_text": "60分钟收盘站上 19,170，随后回踩不破",
+        "trigger": 19015.0,
+        "trigger_text": "60分钟收盘站上 19,015，随后回踩不破",
         "entry": [
-          19130.0,
-          19175.0
+          18975.0,
+          19020.0
         ],
-        "stop": 18875.0,
+        "stop": 18870.0,
         "targets": [
-          19565.0,
-          19835.0
+          19215.0,
+          19350.0
         ],
-        "invalid": "60分钟重新跌破 18,875",
+        "invalid": "60分钟重新跌破 18,870",
         "confirmation": "突破不是买点本身；回踩确认后才执行"
       },
       "short": {
         "priority": "优先观察",
         "status": "未触发",
-        "trigger": 18875.0,
-        "trigger_text": "60分钟收盘跌破 18,875，随后反抽不过",
+        "trigger": 18870.0,
+        "trigger_text": "60分钟收盘跌破 18,870，随后反抽不过",
         "entry": [
-          18870.0,
-          18915.0
+          18865.0,
+          18910.0
         ],
-        "stop": 19170.0,
+        "stop": 19015.0,
         "targets": [
-          18480.0,
-          18210.0
+          18635.0,
+          18535.0
         ],
-        "invalid": "60分钟重新站上 19,170",
-        "confirmation": "破位不是卖点本身；反抽确认后才执行"
-      },
-      "ari": {
-        "environment": "RED · 空头主场",
-        "momentum": "空头动量扩张"
-      },
-      "daily": {
-        "score": -2.08,
-        "bias": "偏空"
-      },
-      "url": "https://abysstrades.xyz/#detail?symbol=AL",
-      "stale": false
-    },
-    {
-      "symbol": "ZN",
-      "name": "沪锌",
-      "sector": "有色",
-      "updated_at": "2026-12-16T15:34:38+08:00",
-      "quote": {
-        "last": 23090.0,
-        "change_pct": 0.0107244,
-        "time": "2026-12-16 15:00:00",
-        "open_interest": 89872.0,
-        "volume": 113261.0
-      },
-      "score": -1.86,
-      "bias": "偏空",
-      "tone": "down",
-      "support": [
-        23065.0,
-        23010.0
-      ],
-      "resistance": [
-        23285.0,
-        23425.0
-      ],
-      "long": {
-        "priority": "次选",
-        "status": "未触发",
-        "trigger": 23305.0,
-        "trigger_text": "60分钟收盘站上 23,305，随后回踩不破",
-        "entry": [
-          23265.0,
-          23310.0
-        ],
-        "stop": 23050.0,
-        "targets": [
-          23650.0,
-          23885.0
-        ],
-        "invalid": "60分钟重新跌破 23,050",
-        "confirmation": "突破不是买点本身；回踩确认后才执行"
-      },
-      "short": {
-        "priority": "优先观察",
-        "status": "未触发",
-        "trigger": 23050.0,
-        "trigger_text": "60分钟收盘跌破 23,050，随后反抽不过",
-        "entry": [
-          23045.0,
-          23090.0
-        ],
-        "stop": 23305.0,
-        "targets": [
-          22705.0,
-          22470.0
-        ],
-        "invalid": "60分钟重新站上 23,305",
-        "confirmation": "破位不是卖点本身；反抽确认后才执行"
-      },
-      "ari": {
-        "environment": "RED · 空头主场",
-        "momentum": "空头动量扩张"
-      },
-      "daily": {
-        "score": -2.63,
-        "bias": "偏空"
-      },
-      "url": "https://abysstrades.xyz/#detail?symbol=ZN",
-      "stale": false
-    },
-    {
-      "symbol": "PB",
-      "name": "沪铅",
-      "sector": "有色",
-      "updated_at": "2026-12-16T15:34:29+08:00",
-      "quote": {
-        "last": 15480.0,
-        "change_pct": 0.0091265,
-        "time": "2026-12-16 15:00:00",
-        "open_interest": 45967.0,
-        "volume": 50031.0
-      },
-      "score": 0.61,
-      "bias": "震荡/等待",
-      "tone": "neutral",
-      "support": [
-        15470.0,
-        15400.0
-      ],
-      "resistance": [
-        15540.0,
-        15575.0
-      ],
-      "long": {
-        "priority": "优先观察",
-        "status": "未触发",
-        "trigger": 15550.0,
-        "trigger_text": "60分钟收盘站上 15,550，随后回踩不破",
-        "entry": [
-          15530.0,
-          15550.0
-        ],
-        "stop": 15455.0,
-        "targets": [
-          15675.0,
-          15760.0
-        ],
-        "invalid": "60分钟重新跌破 15,455",
-        "confirmation": "突破不是买点本身；回踩确认后才执行"
-      },
-      "short": {
-        "priority": "次选",
-        "status": "未触发",
-        "trigger": 15455.0,
-        "trigger_text": "60分钟收盘跌破 15,455，随后反抽不过",
-        "entry": [
-          15455.0,
-          15480.0
-        ],
-        "stop": 15550.0,
-        "targets": [
-          15330.0,
-          15245.0
-        ],
-        "invalid": "60分钟重新站上 15,550",
-        "confirmation": "破位不是卖点本身；反抽确认后才执行"
-      },
-      "ari": {
-        "environment": "GREEN · 多头主场",
-        "momentum": "多头动量扩张"
-      },
-      "daily": {
-        "score": 1.35,
-        "bias": "偏多"
-      },
-      "url": "https://abysstrades.xyz/#detail?symbol=PB",
-      "stale": false
-    },
-    {
-      "symbol": "NI",
-      "name": "沪镍",
-      "sector": "有色",
-      "updated_at": "2026-12-16T15:34:27+08:00",
-      "quote": {
-        "last": 115000.0,
-        "change_pct": 0.0009574,
-        "time": "2026-12-16 15:00:00",
-        "open_interest": 137136.0,
-        "volume": 100505.0
-      },
-      "score": -2.27,
-      "bias": "偏空",
-      "tone": "down",
-      "support": [
-        114620.0,
-        114250.0
-      ],
-      "resistance": [
-        115080.0,
-        115700.0
-      ],
-      "long": {
-        "priority": "次选",
-        "status": "未触发",
-        "trigger": 115150.0,
-        "trigger_text": "60分钟收盘站上 115,150，随后回踩不破",
-        "entry": [
-          115010.0,
-          115160.0
-        ],
-        "stop": 114550.0,
-        "targets": [
-          115960.0,
-          116510.0
-        ],
-        "invalid": "60分钟重新跌破 114,550",
-        "confirmation": "突破不是买点本身；回踩确认后才执行"
-      },
-      "short": {
-        "priority": "优先观察",
-        "status": "未触发",
-        "trigger": 114550.0,
-        "trigger_text": "60分钟收盘跌破 114,550，随后反抽不过",
-        "entry": [
-          114540.0,
-          114690.0
-        ],
-        "stop": 115150.0,
-        "targets": [
-          113740.0,
-          113190.0
-        ],
-        "invalid": "60分钟重新站上 115,150",
+        "invalid": "60分钟重新站上 19,015",
         "confirmation": "破位不是卖点本身；反抽确认后才执行"
       },
       "ari": {
@@ -475,64 +271,132 @@
         "score": -2.58,
         "bias": "偏空"
       },
-      "url": "https://abysstrades.xyz/#detail?symbol=NI",
+      "url": "https://abysstrades.xyz/#detail?symbol=AL",
       "stale": false
     },
     {
-      "symbol": "SN",
-      "name": "沪锡",
+      "symbol": "ZN",
+      "name": "沪锌",
       "sector": "有色",
-      "updated_at": "2026-12-16T15:34:33+08:00",
+      "updated_at": "2026-12-17T10:19:36+08:00",
       "quote": {
-        "last": 318640.0,
-        "change_pct": 0.0280036,
-        "time": "2026-12-16 15:00:00",
-        "open_interest": 30230.0,
-        "volume": 281069.0
+        "last": 23340.0,
+        "change_pct": 0.0174368,
+        "time": "2026-12-17 10:15:00",
+        "open_interest": 93866.0,
+        "volume": 65512.0
       },
-      "score": 0.21,
+      "score": -1.01,
       "bias": "震荡/等待",
       "tone": "neutral",
       "support": [
-        318060.0,
-        314350.0
+        23210.0,
+        23145.0
       ],
       "resistance": [
-        322790.0,
-        330370.0
+        23350.0,
+        23675.0
       ],
       "long": {
-        "priority": "优先观察",
+        "priority": "不追价·等回踩",
         "status": "未触发",
-        "trigger": 323130.0,
-        "trigger_text": "60分钟收盘站上 323,130，随后回踩不破",
+        "trigger": 23365.0,
+        "trigger_text": "60分钟收盘站上 23,365，随后回踩不破",
         "entry": [
-          322370.0,
-          323210.0
+          23330.0,
+          23370.0
         ],
-        "stop": 317710.0,
+        "stop": 23195.0,
         "targets": [
-          330370.0,
-          335310.0
+          23680.0,
+          23755.0
         ],
-        "invalid": "60分钟重新跌破 317,710",
+        "invalid": "60分钟重新跌破 23,195",
         "confirmation": "突破不是买点本身；回踩确认后才执行"
       },
       "short": {
+        "priority": "优先观察",
+        "status": "未触发",
+        "trigger": 23195.0,
+        "trigger_text": "60分钟收盘跌破 23,195，随后反抽不过",
+        "entry": [
+          23190.0,
+          23235.0
+        ],
+        "stop": 23365.0,
+        "targets": [
+          22960.0,
+          22805.0
+        ],
+        "invalid": "60分钟重新站上 23,365",
+        "confirmation": "破位不是卖点本身；反抽确认后才执行"
+      },
+      "ari": {
+        "environment": "RED · 空头主场",
+        "momentum": "空头动量扩张"
+      },
+      "daily": {
+        "score": -1.8,
+        "bias": "偏空"
+      },
+      "url": "https://abysstrades.xyz/#detail?symbol=ZN",
+      "stale": false
+    },
+    {
+      "symbol": "PB",
+      "name": "沪铅",
+      "sector": "有色",
+      "updated_at": "2026-12-17T10:19:26+08:00",
+      "quote": {
+        "last": 15415.0,
+        "change_pct": 0.0068583,
+        "time": "2026-12-17 10:15:00",
+        "open_interest": 57107.0,
+        "volume": 27562.0
+      },
+      "score": -0.15,
+      "bias": "震荡/等待",
+      "tone": "neutral",
+      "support": [
+        15390.0,
+        15240.0
+      ],
+      "resistance": [
+        15430.0,
+        15505.0
+      ],
+      "long": {
         "priority": "次选",
         "status": "未触发",
-        "trigger": 317710.0,
-        "trigger_text": "60分钟收盘跌破 317,710，随后反抽不过",
+        "trigger": 15445.0,
+        "trigger_text": "60分钟收盘站上 15,445，随后回踩不破",
         "entry": [
-          317630.0,
-          318480.0
+          15420.0,
+          15445.0
         ],
-        "stop": 323130.0,
+        "stop": 15380.0,
         "targets": [
-          310480.0,
-          305530.0
+          15530.0,
+          15590.0
         ],
-        "invalid": "60分钟重新站上 323,130",
+        "invalid": "60分钟重新跌破 15,380",
+        "confirmation": "突破不是买点本身；回踩确认后才执行"
+      },
+      "short": {
+        "priority": "优先观察",
+        "status": "未触发",
+        "trigger": 15380.0,
+        "trigger_text": "60分钟收盘跌破 15,380，随后反抽不过",
+        "entry": [
+          15380.0,
+          15405.0
+        ],
+        "stop": 15445.0,
+        "targets": [
+          15240.0,
+          15235.0
+        ],
+        "invalid": "60分钟重新站上 15,445",
         "confirmation": "破位不是卖点本身；反抽确认后才执行"
       },
       "ari": {
@@ -540,8 +404,144 @@
         "momentum": "动量过渡，等待方向"
       },
       "daily": {
-        "score": 1.3,
-        "bias": "偏多"
+        "score": 0.76,
+        "bias": "震荡/等待"
+      },
+      "url": "https://abysstrades.xyz/#detail?symbol=PB",
+      "stale": false
+    },
+    {
+      "symbol": "NI",
+      "name": "沪镍",
+      "sector": "有色",
+      "updated_at": "2026-12-17T10:19:25+08:00",
+      "quote": {
+        "last": 115410.0,
+        "change_pct": 0.0036525,
+        "time": "2026-12-17 10:15:00",
+        "open_interest": 144409.0,
+        "volume": 77031.0
+      },
+      "score": -1.6,
+      "bias": "偏空",
+      "tone": "down",
+      "support": [
+        114830.0,
+        114610.0
+      ],
+      "resistance": [
+        116220.0,
+        116400.0
+      ],
+      "long": {
+        "priority": "次选",
+        "status": "未触发",
+        "trigger": 116280.0,
+        "trigger_text": "60分钟收盘站上 116,280，随后回踩不破",
+        "entry": [
+          116150.0,
+          116290.0
+        ],
+        "stop": 114770.0,
+        "targets": [
+          118270.0,
+          119640.0
+        ],
+        "invalid": "60分钟重新跌破 114,770",
+        "confirmation": "突破不是买点本身；回踩确认后才执行"
+      },
+      "short": {
+        "priority": "优先观察",
+        "status": "未触发",
+        "trigger": 114770.0,
+        "trigger_text": "60分钟收盘跌破 114,770，随后反抽不过",
+        "entry": [
+          114760.0,
+          114910.0
+        ],
+        "stop": 116280.0,
+        "targets": [
+          112780.0,
+          111410.0
+        ],
+        "invalid": "60分钟重新站上 116,280",
+        "confirmation": "破位不是卖点本身；反抽确认后才执行"
+      },
+      "ari": {
+        "environment": "RED · 空头主场",
+        "momentum": "空头动量扩张"
+      },
+      "daily": {
+        "score": -2.31,
+        "bias": "偏空"
+      },
+      "url": "https://abysstrades.xyz/#detail?symbol=NI",
+      "stale": false
+    },
+    {
+      "symbol": "SN",
+      "name": "沪锡",
+      "sector": "有色",
+      "updated_at": "2026-12-17T10:19:33+08:00",
+      "quote": {
+        "last": 322230.0,
+        "change_pct": 0.0184582,
+        "time": "2026-12-17 10:15:00",
+        "open_interest": 30152.0,
+        "volume": 177878.0
+      },
+      "score": 0.48,
+      "bias": "震荡/等待",
+      "tone": "neutral",
+      "support": [
+        318360.0,
+        314810.0
+      ],
+      "resistance": [
+        324940.0,
+        330370.0
+      ],
+      "long": {
+        "priority": "优先观察",
+        "status": "未触发",
+        "trigger": 325270.0,
+        "trigger_text": "60分钟收盘站上 325,270，随后回踩不破",
+        "entry": [
+          324530.0,
+          325350.0
+        ],
+        "stop": 318030.0,
+        "targets": [
+          334870.0,
+          341460.0
+        ],
+        "invalid": "60分钟重新跌破 318,030",
+        "confirmation": "突破不是买点本身；回踩确认后才执行"
+      },
+      "short": {
+        "priority": "次选",
+        "status": "未触发",
+        "trigger": 318030.0,
+        "trigger_text": "60分钟收盘跌破 318,030，随后反抽不过",
+        "entry": [
+          317950.0,
+          318780.0
+        ],
+        "stop": 325270.0,
+        "targets": [
+          308430.0,
+          301840.0
+        ],
+        "invalid": "60分钟重新站上 325,270",
+        "confirmation": "破位不是卖点本身；反抽确认后才执行"
+      },
+      "ari": {
+        "environment": "GREEN · 多头主场",
+        "momentum": "多头动量扩张"
+      },
+      "daily": {
+        "score": 1.04,
+        "bias": "震荡/等待"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=SN",
       "stale": false
