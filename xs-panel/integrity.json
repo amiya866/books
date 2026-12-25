@@ -1,5 +1,22 @@
 {
-  "active": false,
-  "status": "账实检查通过",
-  "checked_at": "2026-12-24T23:00:03"
+  "sig_date": "2026-12-25",
+  "reasons": [
+    "2026-12-25 冻结权重因子缺席：CU.外盘强弱,ZN.外盘强弱,PB.外盘强弱,NI.外盘强弱"
+  ],
+  "details": {
+    "missing_equity_days": [],
+    "incomplete_price_days": {},
+    "missing_factor_days": {
+      "2026-12-25": [
+        "CU.外盘强弱",
+        "ZN.外盘强弱",
+        "PB.外盘强弱",
+        "NI.外盘强弱"
+      ]
+    }
+  },
+  "active": true,
+  "status": "不可记账、不可交易",
+  "created_at": "2026-12-25T14:56:27",
+  "incident_sha256": "f83168965dce25d9df734f64fe56f3f9c99c6dc13954a13f4703b8fa7aa1ee5c"
 }
