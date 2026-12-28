@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:04:14+08:00",
+  "generated_at": "2026-12-28T15:05:12+08:00",
   "source": "https://abysstrades.xyz",
   "items": [
     {
@@ -68,7 +68,8 @@
         "bias": "震荡/等待"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=AU",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (7) Failed to connect to abysstrades.xyz:443 after 2846 ms: Could not connect to server\r\n"
     },
     {
       "symbol": "AG",
@@ -136,7 +137,8 @@
         "bias": "震荡/等待"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=AG",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (7) Failed to connect to abysstrades.xyz:443 after 2411 ms: Could not connect to server\r\n"
     },
     {
       "symbol": "CU",
@@ -204,7 +206,8 @@
         "bias": "震荡/等待"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=CU",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (7) Failed to connect to abysstrades.xyz:443 after 2374 ms: Could not connect to server\r\n"
     },
     {
       "symbol": "AL",
@@ -272,7 +275,8 @@
         "bias": "偏空"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=AL",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (7) Failed to connect to abysstrades.xyz:443 after 2295 ms: Could not connect to server\r\n"
     },
     {
       "symbol": "ZN",
@@ -340,7 +344,8 @@
         "bias": "偏多"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=ZN",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (7) Failed to connect to abysstrades.xyz:443 after 2378 ms: Could not connect to server\r\n"
     },
     {
       "symbol": "PB",
@@ -408,7 +413,8 @@
         "bias": "震荡/等待"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=PB",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (7) Failed to connect to abysstrades.xyz:443 after 2305 ms: Could not connect to server\r\n"
     },
     {
       "symbol": "NI",
@@ -476,7 +482,8 @@
         "bias": "偏空"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=NI",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (7) Failed to connect to abysstrades.xyz:443 after 2360 ms: Could not connect to server\r\n"
     },
     {
       "symbol": "SN",
@@ -544,10 +551,20 @@
         "bias": "震荡/等待"
       },
       "url": "https://abysstrades.xyz/#detail?symbol=SN",
-      "stale": false
+      "stale": true,
+      "fetch_error": "curl: (7) Failed to connect to abysstrades.xyz:443 after 2343 ms: Could not connect to server\r\n"
     }
   ],
-  "errors": [],
+  "errors": [
+    "AU: 沿用上一版（curl: (7) Failed to connect to abysstrades.xyz:443 after 2846 ms: Could not connect to server\r\n）",
+    "AG: 沿用上一版（curl: (7) Failed to connect to abysstrades.xyz:443 after 2411 ms: Could not connect to server\r\n）",
+    "CU: 沿用上一版（curl: (7) Failed to connect to abysstrades.xyz:443 after 2374 ms: Could not connect to server\r\n）",
+    "AL: 沿用上一版（curl: (7) Failed to connect to abysstrades.xyz:443 after 2295 ms: Could not connect to server\r\n）",
+    "ZN: 沿用上一版（curl: (7) Failed to connect to abysstrades.xyz:443 after 2378 ms: Could not connect to server\r\n）",
+    "PB: 沿用上一版（curl: (7) Failed to connect to abysstrades.xyz:443 after 2305 ms: Could not connect to server\r\n）",
+    "NI: 沿用上一版（curl: (7) Failed to connect to abysstrades.xyz:443 after 2360 ms: Could not connect to server\r\n）",
+    "SN: 沿用上一版（curl: (7) Failed to connect to abysstrades.xyz:443 after 2343 ms: Could not connect to server\r\n）"
+  ],
   "xs": {
     "active": true,
     "status": "不可记账、不可交易",
